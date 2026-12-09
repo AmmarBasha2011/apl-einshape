@@ -1,20 +1,20 @@
 {
-  "name": "einshape",
-  "package": "einshape",
-  "version": "1.0.0",
-  "title": "مكتبة einshape — مكتبة einshape للغة APL للغة APL",
-  "description": "مكتبة einshape للغة APL. كلمات عربية للغة APL تلف حزمة einshape.",
-  "entry": "einshape_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "einshape"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "einshape"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-einshape"
+ "name": "einshape",
+ "package": "einshape",
+ "version": "1.0.0",
+ "title": "مكتبة einshape للغة APL",
+ "description": "مكتبة einshape للغة APL. كلمات عربية للغة APL تلف حزمة einshape.",
+ "entry": "einshape_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "einshape"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "einshape"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-einshape"
 }
